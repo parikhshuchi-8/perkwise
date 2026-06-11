@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offer Review | Perkwise</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="/"><span>Perkwise</span></a>
+    <div>
+      <a href="/">Home</a>
+      <a href="/survey">Start</a>
+    </div>
+  </nav>
+  <main class="container">
+    <span class="eyebrow">Scraper health</span>
+    <h1>Offer review queue</h1>
+    <p class="privacy-note">Low-confidence and failed scrapes are listed here so they can be checked against issuer pages before relying on them heavily.</p>
+    <section id="adminSummary" class="summary"></section>
+    <section class="table-wrap">
+      <table id="reviewTable">
+        <thead><tr><th>Card</th><th>Status</th><th>Confidence</th><th>Value</th><th>Minimum spend</th><th>Checked</th><th>Scraped context</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

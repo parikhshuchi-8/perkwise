@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Survey | Perkwise</title><link rel="stylesheet" href="static/styles.css" /></head>
+<body>
+<nav class="nav"><a class="brand" href="index.html"><span>Perkwise</span></a><div><a href="learn.html">Learn</a><a href="index.html">Home</a></div></nav>
+<main class="container narrow">
+  <span class="eyebrow">Personal fit check</span>
+  <h1>Tell Perkwise what your money is already doing.</h1>
+  <p class="privacy-note">Your responses stay in this prototype session. We do not sell, transmit, or share your information with third parties. Do not enter SSN, full date of birth, or bank login information.</p>
+  <form id="surveyForm" class="survey">
+    <fieldset><legend>Eligibility basics</legend>
+      <label>Annual income, pre-tax <input required name="annual_income" type="number" min="0" placeholder="85000" /></label>
+      <label>Estimated credit score <input required name="credit_score" type="number" min="300" max="850" placeholder="720" /></label>
+      <label>Current credit utilization % <input name="utilization" type="number" min="0" max="100" placeholder="12" /></label>
+      <label>Number of credit cards opened in last 24 months <input name="new_cards_24m" type="number" min="0" placeholder="1" /></label>
+      <label>Any missed payments in last 24 months?
+        <select name="missed_payments"><option value="no">No</option><option value="yes">Yes</option></select>
+      </label>
+    </fieldset>
+    <fieldset><legend>Average monthly spend</legend><div class="grid two" id="spendGrid"></div></fieldset>
+    <fieldset><legend>Where do you expect to spend more?</legend><div class="chips" id="increaseGrid"></div></fieldset>
+    <fieldset><legend>Lifestyle goals</legend><div class="chips" id="goalGrid"></div></fieldset>
+    <fieldset><legend>Promo timing</legend>
+      <label>Upcoming large purchase or trip budget in the next 3 months <input name="upcoming_large_purchase" type="number" min="0" placeholder="2500" /></label>
+      <label>When are you thinking of applying?
+        <select name="apply_timing"><option value="soon">Soon, if the offer is strong</option><option value="this_month">This month</option><option value="next_3_months">Within 3 months</option><option value="researching">Just researching</option></select>
+      </label>
+    </fieldset>
+    <fieldset><legend>Annual fee comfort</legend>
+      <label>Are you willing to pay a credit card annual fee?
+        <select name="annual_fee_ok"><option value="no">No</option><option value="yes">Yes</option></select>
+      </label>
+      <label>Maximum annual fee budget <input name="max_annual_fee" type="range" min="0" max="800" step="5" value="95" oninput="feeOut.value='$'+this.value" /></label>
+      <output id="feeOut">$95</output>
+    </fieldset>
+    <button class="button" type="submit">Build my ranking</button>
+  </form>
+</main>
+<script src="static/app.js"></script>
+</body>
+</html>

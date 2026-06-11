@@ -1,0 +1,245 @@
+{
+  "source": "public_page_scraper",
+  "generated_at": "2026-06-11T01:53:37.422249+00:00",
+  "offers": [
+    {
+      "card_name": "Chase Sapphire Preferred",
+      "issuer": "Chase",
+      "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "current_offer": {
+        "name": "100,000 point welcome offer",
+        "status": "scraped",
+        "urgency": "standard",
+        "estimated_value": 1000.0,
+        "minimum_spend": 4000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Medium scraper confidence; verify issuer terms",
+        "tags": [
+          "travel",
+          "restaurants"
+        ],
+        "annual_fee_detected": 95,
+        "source_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+        "raw_excerpt": "Chase Sapphire Preferred Credit Card | Chase.com Enjoy a premium travel and dining experience with 5x points on travel purchased through Chase, 3x points on dining and 2x on travel. Learn more about Chase Sapphire Preferred. Chase Sapphire Preferred Credit Car",
+        "content_hash": "f064685fe79a0630"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Capital One Venture Rewards",
+      "issuer": "Capital One",
+      "source": "https://www.capitalone.com/credit-cards/venture/",
+      "current_offer": {
+        "name": "75,000 point welcome offer",
+        "status": "scraped",
+        "urgency": "standard",
+        "estimated_value": 750.0,
+        "minimum_spend": 4000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Medium scraper confidence; verify issuer terms",
+        "tags": [
+          "travel",
+          "shopping"
+        ],
+        "annual_fee_detected": 95,
+        "source_url": "https://www.capitalone.com/credit-cards/venture/",
+        "raw_excerpt": "Venture Rewards Travel Card \u2014 Apply Today| Capital One Earn unlimited miles with the Capital One Venture Rewards travel credit card. Redeem anytime with no seat restrictions or blackout dates. Venture Rewards Travel Card \u2014 Apply Today| Capital One Skip to main",
+        "content_hash": "a3baa03b1b033e6f"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Capital One Venture X",
+      "issuer": "Capital One",
+      "source": "https://www.capitalone.com/credit-cards/venture-x/",
+      "current_offer": {
+        "name": "Demo premium travel bonus",
+        "status": "needs_review",
+        "urgency": "expiring_soon",
+        "estimated_value": 900,
+        "minimum_spend": 6000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Low scraper confidence; verify issuer terms",
+        "tags": [
+          "travel",
+          "hotels",
+          "flights"
+        ],
+        "annual_fee_detected": 395,
+        "source_url": "https://www.capitalone.com/credit-cards/venture-x/",
+        "raw_excerpt": "Venture X Rewards | Capital One Earn miles on hotels and rental cars as well as miles on flights booked with Capital One Travel, plus miles on all other purchases. Apply today. Venture X Rewards | Capital One Skip to main content Sign In Credit Cards Checking",
+        "content_hash": "082bb8a797f2d04a"
+      },
+      "error": null
+    },
+    {
+      "card_name": "American Express Gold Card",
+      "issuer": "American Express",
+      "source": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "current_offer": {
+        "name": "Demo dining and grocery welcome offer",
+        "status": "needs_review",
+        "urgency": "standard",
+        "estimated_value": 720,
+        "minimum_spend": 6000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Low scraper confidence; verify issuer terms",
+        "tags": [
+          "restaurants",
+          "groceries",
+          "travel"
+        ],
+        "annual_fee_detected": 0.0,
+        "source_url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+        "raw_excerpt": "The American Express\u00ae Gold Card search Unlock exciting rewards and benefits with the American Express\u00ae Gold Card. Earn 4X points on restaurants & at U.S. supermarkets on up to $25,000 per year in purchases. Terms Apply. The American Express\u00ae Gold Card Skip to",
+        "content_hash": "25079b34bd7d68dd"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Wells Fargo Active Cash",
+      "issuer": "Wells Fargo",
+      "source": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "current_offer": {
+        "name": "$200 cash welcome offer",
+        "status": "scraped",
+        "urgency": "standard",
+        "estimated_value": 200.0,
+        "minimum_spend": 500,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Medium scraper confidence; verify issuer terms",
+        "tags": [
+          "shopping",
+          "utilities",
+          "healthcare"
+        ],
+        "annual_fee_detected": 0.0,
+        "source_url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+        "raw_excerpt": "Corporate & Investment Banking Credit Cards > Wells Fargo Active Cash\u00ae Card Wells Fargo Active Cash\u00ae Credit Card Earn a $200 cash rewards bonus when you spend $500 in purchases in the first 3 months 1 Plus, earn unlimited 2% cash rewards on purchases 2 $0 Annual Fee Important Credit Terms Apply now Offers may differ from time to time and depend on the marketing channel, such as",
+        "content_hash": "3b5c013ef366756f"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Discover it Cash Back",
+      "issuer": "Discover",
+      "source": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "current_offer": {
+        "name": "Cash back match offer",
+        "status": "scraped",
+        "urgency": "standard",
+        "estimated_value": 300,
+        "minimum_spend": 0,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Medium scraper confidence; verify issuer terms",
+        "tags": [
+          "groceries",
+          "restaurants",
+          "shopping",
+          "transportation"
+        ],
+        "annual_fee_detected": 0.0,
+        "source_url": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+        "raw_excerpt": "Discover it\u00ae Cash Back Credit Card | Apply in Minutes We match all the cash back earned at the end of your 1st year! $0 annual fee & 2X cash back your 1st year. See terms & apply today! Discover it\u00ae Cash Back Credit Card | Apply in Minutes Action required: Update your browser We noticed that you're using an old version of your internet browser to access this page. To protect",
+        "content_hash": "f0acd654142eca5a"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Citi Strata Premier",
+      "issuer": "Citi",
+      "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "current_offer": {
+        "name": "Demo travel points welcome offer",
+        "status": "needs_review",
+        "urgency": "standard",
+        "estimated_value": 700,
+        "minimum_spend": 4000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Low scraper confidence; verify issuer terms",
+        "tags": [
+          "travel",
+          "restaurants",
+          "groceries",
+          "transportation"
+        ],
+        "annual_fee_detected": 95,
+        "source_url": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+        "raw_excerpt": "Citi Strata Premier\u00ae - Travel Credit Card | Citi.com The Strata Premier\u00ae offers great perks like a $100 annual hotel credit and 10X Points on hotels, car rentals and attractions booked through CitiTravel. Citi Strata Premier\u00ae - Travel Credit Card | Citi.com Sk",
+        "content_hash": "e60cc5b61740db20"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Customized Cash Rewards",
+      "issuer": "Bank of America",
+      "source": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+      "current_offer": {
+        "name": "$200 cash welcome offer",
+        "status": "scraped",
+        "urgency": "standard",
+        "estimated_value": 200.0,
+        "minimum_spend": 1000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Medium scraper confidence; verify issuer terms",
+        "tags": [
+          "shopping",
+          "restaurants",
+          "travel",
+          "groceries"
+        ],
+        "annual_fee_detected": 0,
+        "source_url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+        "raw_excerpt": "rica\u00ae Customized Cash Rewards credit card, earn 6% cash back in the category of your choice for the first year. Plus, a $200 cash rewards bonus offer. Bank of America\u00ae Customized Cash Rewards Credit Card Skip to main content Bank of America Sign in Log in Locations En espa\u00f1ol Show/Hide Menu related links Bank of America Home Contact Us Locations Help Schedule an appointment En",
+        "content_hash": "640d188a5874ac59"
+      },
+      "error": null
+    },
+    {
+      "card_name": "Bilt Card 2.0 Base / Housing Rewards",
+      "issuer": "Bilt",
+      "source": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview",
+      "current_offer": {
+        "name": "25,000 point welcome offer",
+        "status": "scraped",
+        "urgency": "expiring_soon",
+        "estimated_value": 250.0,
+        "minimum_spend": 1000,
+        "spend_window_months": 3,
+        "expires": "Issuer terms vary",
+        "last_checked": "2026-06-11",
+        "source_confidence": "Medium scraper confidence; verify issuer terms",
+        "tags": [
+          "rent",
+          "travel",
+          "restaurants"
+        ],
+        "annual_fee_detected": 0.0,
+        "source_url": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview",
+        "raw_excerpt": "Bilt Card 2.0 Program Overview \u2013 Bilt Rewards Support Thanks for your interest in the Bilt Card 2.0 program! Below you'll find answers to common questions about the Bilt Card 2.0 program,... Bilt Card 2.0 Program Overview \u2013 Bilt Rewards Support Skip to main co",
+        "content_hash": "79b35ce34838a12b"
+      },
+      "error": null
+    }
+  ],
+  "notes": [
+    "Scraper output is estimated from public pages and should be verified before users apply.",
+    "Targeted, logged-in, referral, and affiliate-only offers are intentionally not scraped."
+  ]
+}
